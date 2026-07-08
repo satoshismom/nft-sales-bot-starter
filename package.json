@@ -1,0 +1,35 @@
+{
+  "name": "nft-sales-bot-starter",
+  "version": "1.0.0",
+  "description": "Open-source NFT sales bot starter kit for OpenSea sales alerts, sweep detection, image cards, X posting, safe backfill, and PM2 deployment.",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "tsx src/index.ts",
+    "start": "tsx src/index.ts",
+    "dry-run": "tsx src/scripts/dryRunLatestSales.ts",
+    "debug-sales": "tsx src/scripts/debugSales.ts",
+    "debug-recap": "tsx src/scripts/debugRecap.ts",
+    "debug-window": "tsx src/scripts/debugWindow.ts",
+    "backfill-post": "tsx src/scripts/backfillPost.ts",
+    "post-test": "tsx src/scripts/postTestTweet.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "sharp": "^0.34.5",
+    "twitter-api-v2": "^1.29.0",
+    "viem": "^2.52.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
